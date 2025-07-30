@@ -1,15 +1,11 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { CommonModule } from '@angular/common';
+
 
 @Component({
   selector: 'app-login',
-  imports: [],
-  template: ` <section>
-      <form>
-        <input type="text" placeholder="Filter by city" />
-        <button class="primary" type="button">Search</button>
-      </form>
-    </section>
-  `,
+  imports: [CommonModule, FormsModule],
   templateUrl: './login.html',
 
   styleUrl: './login.css',
@@ -18,4 +14,26 @@ import { Component } from '@angular/core';
 export class Login {
   //Variáveis de imagem
   logotipo: string = 'logotipo-removebg-preview.png';
+
+  email = '';
+  senha = '';
+
+  mostrarValor() {
+    if(!this.email || !this.senha) {
+      alert('Por favor, preencha todos os campos!');
+      return;
+    }
+
+    console.log('Tentativa de login com:', {
+    email: this.email,
+    senha: this.senha
+    
+  });
+
+  alert(`Login realizado com: ${this.email}`);
+  }
+
+  
+  
+  
 }
