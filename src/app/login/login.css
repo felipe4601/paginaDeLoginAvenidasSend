@@ -117,6 +117,7 @@ body {
     box-shadow: 0 0 10px rgba(red, green, blue, alpha);
     margin-top: 10px;
     margin-left: 50px;
+    box-shadow: 2px 2px 3.5px rgb(187, 187, 187);
     
 }
 
