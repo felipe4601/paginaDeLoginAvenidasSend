@@ -12,7 +12,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: #fdfdfd;
+    background: #fff;
     background-size: cover;
     background-position: center;
 }
@@ -28,7 +28,7 @@ body {
 }
 .container{
     width: 500px;
-    background-color: #fff;
+    background-color: #f5f5f5;
     border: 2px  rgba(red, green, blue, alpha);
     border-radius: 10px;
     padding: 0px, 0px;

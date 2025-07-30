@@ -17,5 +17,5 @@ import { Component } from '@angular/core';
 })
 export class Login {
   //Variáveis de imagem
-  logotipo: string = 'logotipo.png';
+  logotipo: string = 'logotipo-removebg-preview.png';
 }
