@@ -22,9 +22,9 @@ body {
     transform: translateX(-50%);
     position: relative;
     left: 50%;
-    width: 90px;
+    width: 80px;
     height: 45px;
-    top: -100px;
+    top: -75px;
 }
 .container{
     width: 500px;
@@ -41,9 +41,10 @@ body {
     text-align: center;
     margin-top: 70px;
     color: #12284C;
+    
 }
 
-.input-box{
+.input-box input-idade{
     
     position: relative;
     width: 400px;
@@ -52,6 +53,7 @@ body {
     left: 50px;
     top: 0px;
     margin-top: -15px;
+    
 }
 
 .input-box input{
@@ -60,11 +62,12 @@ body {
     background-color: transparent;
     border: none;
     border-radius: 40px;
-    border: 2px solid #12284C;
+    border: 1.5px solid #12284C;
     outline: none;
     font-size: 16px;
     color: #12284C;
     padding: 20px 45px 20px 20px;  
+    background-color: #ffffffcf;
 
 }
 
@@ -117,6 +120,7 @@ body {
     box-shadow: 0 0 10px rgba(red, green, blue, alpha);
     margin-top: 10px;
     margin-left: 50px;
+    box-shadow: 2px 2px 3.5px rgb(187, 187, 187);
     
 }
 

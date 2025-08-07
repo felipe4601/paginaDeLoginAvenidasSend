@@ -1,0 +1,172 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+    
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #fff;
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-basis: auto;
+    flex-shrink: auto;
+   
+}
+.container{
+    display: flex;
+    width: 560px;
+    background-color:#f6f6f6 ;
+    border: 2px  rgba(red, green, blue, alpha);
+    border-radius: 20px;
+    padding: 0px, 0px;
+    box-shadow: 2px 2px 8px rgb(195, 195, 195);
+    height: 530px; 
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-basis: auto;
+    flex-shrink: auto; 
+    padding: 35px 54px ;
+    
+
+    h1{
+        font-size: 35px;
+        text-align: center;
+        color: #12284C;
+        line-height: 1;
+        margin-bottom: 15px;
+        margin-top: 15px;
+
+    }
+    .logotipo-avenida{
+    width: 80px;
+    height: 45px;
+}
+
+
+.form-row-1{
+    width: 100%;
+    display: flex; 
+    justify-content: center;
+    flex-direction: row;
+    height:44px;
+
+}
+.form-row-2{
+    width: 100%;
+    display: flex; 
+    justify-content: center;
+    flex-direction: column;
+   
+}
+
+
+.input-area-1 {
+    width: 100%;
+    border-radius: 14px;
+    height: 40px;
+    border: #12284C 0.5px solid;
+}
+
+.input-group-1{
+    padding-bottom: 20px;
+}
+
+
+#input-group-1{
+    width: 100%;
+    padding-right:20px ;
+    height: 55px;
+    
+}
+
+#input-group-2{
+    width: 100%;
+    padding-left: 20px;
+}
+
+.input-group-2{
+    width: 100%;
+    padding-left: 20px;
+    height: 100%;
+    flex-direction: column;
+    display: flex; 
+    justify-content: center;
+    padding: 0px;
+}
+#input-observacoes{
+    margin-bottom: 30px;
+}
+
+label[for="input-veiculos"]{
+    margin-top: 10px;
+    
+}
+
+label{
+    color: #12284c;
+}
+
+ 
+.input-group-2{
+    margin-top: 15px;
+}
+
+.input-area-2 {
+    align-items: center;
+    width: 100%;
+    border-radius: 14px;
+    height: 55px;
+    margin-top: 3px;
+    border: #12284C 0.5px solid;
+    
+}
+
+
+
+
+
+
+.button-cadastro{
+
+    width: 315px;
+    height:50px;
+    background-color:#12284C;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 20px;
+    color: #ffffff;
+    box-shadow: 0 0 10px rgba(red, green, blue, alpha);
+    box-shadow: 2px 2px 3.5px rgb(187, 187, 187);
+           
+    }
+   
+}
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
