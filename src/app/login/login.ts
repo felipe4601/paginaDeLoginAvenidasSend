@@ -7,7 +7,6 @@ import { CommonModule } from '@angular/common';
   selector: 'app-login',
   imports: [CommonModule, FormsModule],
   templateUrl: './login.html',
-
   styleUrl: './login.css',
 
 })
